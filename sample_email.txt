@@ -1,0 +1,12 @@
+From: Amazon Support <support@amaz0n-secure.com>
+Subject: Urgent: Verify your account immediately
+
+Dear Customer,
+
+We detected unusual activity on your Amazon account.
+Your account will be suspended within 24 hours unless you verify your information.
+
+Click the link below to verify:
+http://amazon.verify-login[.]ru
+
+Amazon Security Team
